@@ -38,6 +38,9 @@ CONVERSE_OBJS = electrons_gipaw.o \
 		set_dvrs.o \
                 efg_module.o \
                 efg.o \
+                hyperfine.o \
+                core_relax.o \
+                lschps.o \
                 c_bands_gipaw.o \
                 h_psi_gipaw.o \
                 stop_code.o \
